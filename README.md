@@ -10,3 +10,4 @@ Claude
 Mod template man
 chat gpt
 Likecristi, and others for suggestions and starship
+gemini
